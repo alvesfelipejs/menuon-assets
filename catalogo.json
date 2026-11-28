@@ -1,5 +1,24 @@
 [
   {
+    "id": "item_1795910325265_hknw",
+    "categoria": "pizza",
+    "nomePrincipal": "portuguesa",
+    "nomes": [
+      "portuguesa"
+    ],
+    "tags": [
+      "mussarela",
+      "presunto",
+      "ovo",
+      "cebola",
+      "azeitona"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/1795910323002_pizza.webp",
+    "path": "sabores/1795910323002_pizza.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-28T23:58:45.265Z"
+  },
+  {
     "id": "item_1795909966581_mj8g",
     "categoria": "pizza",
     "nomePrincipal": "caipira",
