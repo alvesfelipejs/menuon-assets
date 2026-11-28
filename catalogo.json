@@ -1,5 +1,24 @@
 [
   {
+    "id": "item_1795909966581_mj8g",
+    "categoria": "pizza",
+    "nomePrincipal": "caipira",
+    "nomes": [
+      "caipira"
+    ],
+    "tags": [
+      "mussarela",
+      "bacon",
+      "milho",
+      "frango",
+      "oregano"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/1795909964182_pizza.webp",
+    "path": "sabores/1795909964182_pizza.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-28T23:52:46.581Z"
+  },
+  {
     "id": "item_1795787081242_cdrn",
     "categoria": "fundo",
     "nomePrincipal": "bancada com farinha",
