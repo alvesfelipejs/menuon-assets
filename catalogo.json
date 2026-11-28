@@ -34,19 +34,6 @@
     "dataCriacao": "2026-11-27T13:44:41.242Z"
   },
   {
-    "id": "item_1795727735433_039y",
-    "categoria": "pizza",
-    "nomePrincipal": "fundopizza.jpg",
-    "nomes": [
-      "fundopizza.jpg"
-    ],
-    "tags": [],
-    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/1795727733555_pizza.webp",
-    "path": "sabores/1795727733555_pizza.webp",
-    "autor": "felipe",
-    "dataCriacao": "2026-11-26T21:15:35.433Z"
-  },
-  {
     "id": "item_1795475883629_pvo0",
     "categoria": "pizza",
     "nomePrincipal": "Calabresa",
