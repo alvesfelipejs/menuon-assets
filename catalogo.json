@@ -250,6 +250,34 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1795923320409_l2qd",
+    "categoria": "pizza",
+    "nome": "Marguerita",
+    "nomePrincipal": "Marguerita",
+    "nomes": [
+      "Marguerita"
+    ],
+    "tags": [
+      "mussarela",
+      "parmesão",
+      "manjericão",
+      "tomate"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "parmesão",
+      "manjericão",
+      "tomate"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/marguerita-1795923318224.webp",
+    "path": "sabores/marguerita-1795923318224.webp",
+    "arquivo": "sabores/marguerita-1795923318224.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-29T03:35:20.409Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/marguerita-1795923318224.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795923288431_t6i4",
     "categoria": "pizza",
     "nome": "Palmito",
