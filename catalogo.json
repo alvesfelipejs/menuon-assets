@@ -418,30 +418,6 @@
     "extensao": "webp"
   },
   {
-    "id": "item_1795923288431_t6i4",
-    "categoria": "pizza",
-    "nome": "Palmito",
-    "nomePrincipal": "Palmito",
-    "nomes": [
-      "Palmito"
-    ],
-    "tags": [
-      "mussarela",
-      "palmito"
-    ],
-    "ingredientes": [
-      "mussarela",
-      "palmito"
-    ],
-    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/palmito-1795923285860.webp",
-    "path": "sabores/palmito-1795923285860.webp",
-    "arquivo": "sabores/palmito-1795923285860.webp",
-    "autor": "felipe",
-    "dataCriacao": "2026-11-29T03:34:48.431Z",
-    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/palmito-1795923285860.webp",
-    "extensao": "webp"
-  },
-  {
     "id": "item_1795923353359_6dfd",
     "categoria": "pizza",
     "nome": "Palmito com Catupiry",
