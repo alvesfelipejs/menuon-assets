@@ -1,5 +1,31 @@
 [
   {
+    "id": "item_1795917774240_ts5d",
+    "categoria": "pizza",
+    "nome": "Calabresa",
+    "nomePrincipal": "Calabresa",
+    "nomes": [
+      "Calabresa"
+    ],
+    "tags": [
+      "mussarela",
+      "calabresa",
+      "cebola"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "calabresa",
+      "cebola"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/calabresa-1795917772095.webp",
+    "path": "sabores/calabresa-1795917772095.webp",
+    "arquivo": "sabores/calabresa-1795917772095.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-29T02:02:54.240Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/calabresa-1795917772095.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795917769990_jb0d",
     "categoria": "pizza",
     "nome": "Caipira",
