@@ -164,6 +164,30 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1795923344022_791n",
+    "categoria": "pizza",
+    "nome": "Frango",
+    "nomePrincipal": "Frango",
+    "nomes": [
+      "Frango"
+    ],
+    "tags": [
+      "mussarela",
+      "frango"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "frango"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/frango-1795923341643.webp",
+    "path": "sabores/frango-1795923341643.webp",
+    "arquivo": "sabores/frango-1795923341643.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-29T03:35:44.022Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/frango-1795923341643.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795923339874_bk9k",
     "categoria": "pizza",
     "nome": "Frango com Catupiry",
