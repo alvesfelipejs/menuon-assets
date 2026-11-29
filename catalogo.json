@@ -1,5 +1,35 @@
 [
   {
+    "id": "item_1795917777916_0qdl",
+    "categoria": "pizza",
+    "nome": "Portuguesa",
+    "nomePrincipal": "Portuguesa",
+    "nomes": [
+      "Portuguesa"
+    ],
+    "tags": [
+      "mussarela",
+      "presunto",
+      "ovo",
+      "cebola",
+      "azeitona"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "presunto",
+      "ovo",
+      "cebola",
+      "azeitona"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/portuguesa-1795917775846.webp",
+    "path": "sabores/portuguesa-1795917775846.webp",
+    "arquivo": "sabores/portuguesa-1795917775846.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-29T02:02:57.916Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/portuguesa-1795917775846.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795917774240_ts5d",
     "categoria": "pizza",
     "nome": "Calabresa",
