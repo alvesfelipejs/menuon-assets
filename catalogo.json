@@ -278,6 +278,34 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1795923328040_uyjj",
+    "categoria": "pizza",
+    "nome": "Napolitana",
+    "nomePrincipal": "Napolitana",
+    "nomes": [
+      "Napolitana"
+    ],
+    "tags": [
+      "mussarela",
+      "presunto",
+      "tomate",
+      "parmesao"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "presunto",
+      "tomate",
+      "parmesao"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/napolitana-1795923325836.webp",
+    "path": "sabores/napolitana-1795923325836.webp",
+    "arquivo": "sabores/napolitana-1795923325836.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-29T03:35:28.040Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/napolitana-1795923325836.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795923288431_t6i4",
     "categoria": "pizza",
     "nome": "Palmito",
