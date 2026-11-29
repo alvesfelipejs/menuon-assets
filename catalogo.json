@@ -23,7 +23,8 @@
     "categoria": "pizza",
     "nomePrincipal": "caipira",
     "nomes": [
-      "caipira"
+      "caipira",
+      "Caipira"
     ],
     "tags": [
       "mussarela",
@@ -35,7 +36,9 @@
     "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/1795909964182_pizza.webp",
     "path": "sabores/1795909964182_pizza.webp",
     "autor": "felipe",
-    "dataCriacao": "2026-11-28T23:52:46.581Z"
+    "dataCriacao": "2026-11-28T23:52:46.581Z",
+    "dataAtualizacao": "2026-11-29T00:23:30.868Z",
+    "atualizadoPor": "felipe"
   },
   {
     "id": "item_1795475883629_pvo0",
