@@ -330,5 +330,31 @@
     "dataCriacao": "2026-11-29T02:02:57.916Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/portuguesa-1795917775846.webp",
     "extensao": "webp"
+  },
+  {
+    "id": "item_1795923324217_93pi",
+    "categoria": "pizza",
+    "nome": "Presunto",
+    "nomePrincipal": "Presunto",
+    "nomes": [
+      "Presunto"
+    ],
+    "tags": [
+      "mussarela",
+      "presunto",
+      "tomate"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "presunto",
+      "tomate"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/presunto-1795923321987.webp",
+    "path": "sabores/presunto-1795923321987.webp",
+    "arquivo": "sabores/presunto-1795923321987.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-29T03:35:24.217Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/presunto-1795923321987.webp",
+    "extensao": "webp"
   }
 ]
