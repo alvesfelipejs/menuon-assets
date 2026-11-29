@@ -1,5 +1,29 @@
 [
   {
+    "id": "item_1795923292317_p2cj",
+    "categoria": "pizza",
+    "nome": "Alho",
+    "nomePrincipal": "Alho",
+    "nomes": [
+      "Alho"
+    ],
+    "tags": [
+      "alho",
+      "parmesão"
+    ],
+    "ingredientes": [
+      "alho",
+      "parmesão"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/alho-1795923290242.webp",
+    "path": "sabores/alho-1795923290242.webp",
+    "arquivo": "sabores/alho-1795923290242.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-29T03:34:52.317Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/alho-1795923290242.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795918007785_n85w",
     "categoria": "pizza",
     "nome": "Caipira",
