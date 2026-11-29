@@ -68,10 +68,12 @@
       "Alho"
     ],
     "tags": [
+      "mussarela",
       "alho",
       "parmesão"
     ],
     "ingredientes": [
+      "mussarela",
       "alho",
       "parmesão"
     ],
@@ -81,7 +83,9 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-29T03:34:52.317Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/alho-1795923290242.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "dataAtualizacao": "2026-11-29T03:44:12.259Z",
+    "atualizadoPor": "felipe"
   },
   {
     "id": "item_1795918007785_n85w",
