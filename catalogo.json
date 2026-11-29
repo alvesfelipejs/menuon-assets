@@ -1,5 +1,35 @@
 [
   {
+    "id": "item_1795923316352_5vm5",
+    "categoria": "pizza",
+    "nome": "4 Queijos",
+    "nomePrincipal": "4 Queijos",
+    "nomes": [
+      "4 Queijos"
+    ],
+    "tags": [
+      "mussarela",
+      "provolone",
+      "parmesão",
+      "catupiry",
+      "cheddar"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "provolone",
+      "parmesão",
+      "catupiry",
+      "cheddar"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/4-queijos-1795923314357.webp",
+    "path": "sabores/4-queijos-1795923314357.webp",
+    "arquivo": "sabores/4-queijos-1795923314357.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-29T03:35:16.352Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/4-queijos-1795923314357.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795923312533_ffbk",
     "categoria": "pizza",
     "nome": "4 Queijos",
