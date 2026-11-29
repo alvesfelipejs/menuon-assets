@@ -30,6 +30,56 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1795917774240_ts5d",
+    "categoria": "pizza",
+    "nome": "Calabresa",
+    "nomePrincipal": "Calabresa",
+    "nomes": [
+      "Calabresa"
+    ],
+    "tags": [
+      "mussarela",
+      "calabresa",
+      "cebola"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "calabresa",
+      "cebola"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/calabresa-1795917772095.webp",
+    "path": "sabores/calabresa-1795917772095.webp",
+    "arquivo": "sabores/calabresa-1795917772095.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-29T02:02:54.240Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/calabresa-1795917772095.webp",
+    "extensao": "webp"
+  },
+  {
+    "id": "item_1795923288431_t6i4",
+    "categoria": "pizza",
+    "nome": "Palmito",
+    "nomePrincipal": "Palmito",
+    "nomes": [
+      "Palmito"
+    ],
+    "tags": [
+      "mussarela",
+      "palmito"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "palmito"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/palmito-1795923285860.webp",
+    "path": "sabores/palmito-1795923285860.webp",
+    "arquivo": "sabores/palmito-1795923285860.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-29T03:34:48.431Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/palmito-1795923285860.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795917777916_0qdl",
     "categoria": "pizza",
     "nome": "Portuguesa",
@@ -57,32 +107,6 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-29T02:02:57.916Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/portuguesa-1795917775846.webp",
-    "extensao": "webp"
-  },
-  {
-    "id": "item_1795917774240_ts5d",
-    "categoria": "pizza",
-    "nome": "Calabresa",
-    "nomePrincipal": "Calabresa",
-    "nomes": [
-      "Calabresa"
-    ],
-    "tags": [
-      "mussarela",
-      "calabresa",
-      "cebola"
-    ],
-    "ingredientes": [
-      "mussarela",
-      "calabresa",
-      "cebola"
-    ],
-    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/calabresa-1795917772095.webp",
-    "path": "sabores/calabresa-1795917772095.webp",
-    "arquivo": "sabores/calabresa-1795917772095.webp",
-    "autor": "felipe",
-    "dataCriacao": "2026-11-29T02:02:54.240Z",
-    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/calabresa-1795917772095.webp",
     "extensao": "webp"
   }
 ]
