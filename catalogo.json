@@ -80,6 +80,30 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1795923296692_evmi",
+    "categoria": "pizza",
+    "nome": "Catuperu",
+    "nomePrincipal": "Catuperu",
+    "nomes": [
+      "Catuperu"
+    ],
+    "tags": [
+      "peito de peru",
+      "catupiry"
+    ],
+    "ingredientes": [
+      "peito de peru",
+      "catupiry"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/catuperu-1795923294130.webp",
+    "path": "sabores/catuperu-1795923294130.webp",
+    "arquivo": "sabores/catuperu-1795923294130.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-29T03:34:56.692Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/catuperu-1795923294130.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795923288431_t6i4",
     "categoria": "pizza",
     "nome": "Palmito",
