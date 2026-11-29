@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "id": "item_1795917769990_jb0d",
+    "categoria": "pizza",
+    "nome": "Caipira",
+    "nomePrincipal": "Caipira",
+    "nomes": [
+      "Caipira"
+    ],
+    "tags": [
+      "mussarela",
+      "bacon",
+      "milho",
+      "frango",
+      "oregano"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "bacon",
+      "milho",
+      "frango",
+      "oregano"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/caipira-1795917767804.webp",
+    "path": "sabores/caipira-1795917767804.webp",
+    "arquivo": "sabores/caipira-1795917767804.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-29T02:02:49.990Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/caipira-1795917767804.webp",
+    "extensao": "webp"
+  }
+]
