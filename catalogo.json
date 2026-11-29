@@ -4,8 +4,7 @@
     "categoria": "pizza",
     "nomePrincipal": "portuguesa",
     "nomes": [
-      "portuguesa",
-      "Portuguesa"
+      "portuguesa"
     ],
     "tags": [
       "mussarela",
@@ -19,15 +18,25 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-28T23:58:45.265Z",
     "dataAtualizacao": "2026-11-29T00:23:48.420Z",
-    "atualizadoPor": "felipe"
+    "atualizadoPor": "felipe",
+    "nome": "portuguesa",
+    "ingredientes": [
+      "mussarela",
+      "presunto",
+      "ovo",
+      "cebola",
+      "azeitona"
+    ],
+    "arquivo": "sabores/1795910323002_pizza.webp",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/1795910323002_pizza.webp",
+    "extensao": "webp"
   },
   {
     "id": "item_1795909966581_mj8g",
     "categoria": "pizza",
     "nomePrincipal": "caipira",
     "nomes": [
-      "caipira",
-      "Caipira"
+      "caipira"
     ],
     "tags": [
       "mussarela",
@@ -41,25 +50,17 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-28T23:52:46.581Z",
     "dataAtualizacao": "2026-11-29T00:24:39.427Z",
-    "atualizadoPor": "felipe"
-  },
-  {
-    "id": "item_1795475883629_pvo0",
-    "categoria": "pizza",
-    "nomePrincipal": "Calabresa",
-    "nomes": [
-      "Calabresa"
+    "atualizadoPor": "felipe",
+    "nome": "caipira",
+    "ingredientes": [
+      "mussarela",
+      "bacon",
+      "milho",
+      "frango",
+      "oregano"
     ],
-    "tags": [
-      "mussraela",
-      "calabresa",
-      "cebola"
-    ],
-    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/1795475881191_pizza.webp",
-    "path": "sabores/1795475881191_pizza.webp",
-    "autor": "felipe",
-    "dataCriacao": "2026-11-23T23:18:03.629Z",
-    "dataAtualizacao": "2026-11-29T00:24:04.177Z",
-    "atualizadoPor": "felipe"
+    "arquivo": "sabores/1795909964182_pizza.webp",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/1795909964182_pizza.webp",
+    "extensao": "webp"
   }
 ]
