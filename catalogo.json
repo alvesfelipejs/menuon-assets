@@ -104,6 +104,36 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1795923308797_2f84",
+    "categoria": "pizza",
+    "nome": "Lombo",
+    "nomePrincipal": "Lombo",
+    "nomes": [
+      "Lombo"
+    ],
+    "tags": [
+      "mussarela",
+      "lombo defumado",
+      "lombo",
+      "tomate",
+      "parmesão"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "lombo defumado",
+      "lombo",
+      "tomate",
+      "parmesão"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/lombo-1795923306730.webp",
+    "path": "sabores/lombo-1795923306730.webp",
+    "arquivo": "sabores/lombo-1795923306730.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-29T03:35:08.797Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/lombo-1795923306730.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795923300837_6m6m",
     "categoria": "pizza",
     "nome": "Lombo ao Creme",
