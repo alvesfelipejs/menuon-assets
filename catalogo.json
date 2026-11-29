@@ -104,6 +104,34 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1795923300837_6m6m",
+    "categoria": "pizza",
+    "nome": "Lombo ao Creme",
+    "nomePrincipal": "Lombo ao Creme",
+    "nomes": [
+      "Lombo ao Creme"
+    ],
+    "tags": [
+      "mussarela",
+      "lombo",
+      "milho",
+      "creme de leite"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "lombo",
+      "milho",
+      "creme de leite"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/lombo-ao-creme-1795923298388.webp",
+    "path": "sabores/lombo-ao-creme-1795923298388.webp",
+    "arquivo": "sabores/lombo-ao-creme-1795923298388.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-29T03:35:00.837Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/lombo-ao-creme-1795923298388.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795923288431_t6i4",
     "categoria": "pizza",
     "nome": "Palmito",
