@@ -4,7 +4,8 @@
     "categoria": "pizza",
     "nomePrincipal": "portuguesa",
     "nomes": [
-      "portuguesa"
+      "portuguesa",
+      "Portuguesa"
     ],
     "tags": [
       "mussarela",
@@ -16,7 +17,9 @@
     "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/1795910323002_pizza.webp",
     "path": "sabores/1795910323002_pizza.webp",
     "autor": "felipe",
-    "dataCriacao": "2026-11-28T23:58:45.265Z"
+    "dataCriacao": "2026-11-28T23:58:45.265Z",
+    "dataAtualizacao": "2026-11-29T00:23:48.420Z",
+    "atualizadoPor": "felipe"
   },
   {
     "id": "item_1795909966581_mj8g",
