@@ -386,6 +386,30 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1795923358402_wya9",
+    "categoria": "pizza",
+    "nome": "Palmito",
+    "nomePrincipal": "Palmito",
+    "nomes": [
+      "Palmito"
+    ],
+    "tags": [
+      "mussarela",
+      "palmito picado"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "palmito picado"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/palmito-1795923355451.webp",
+    "path": "sabores/palmito-1795923355451.webp",
+    "arquivo": "sabores/palmito-1795923355451.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-29T03:35:58.402Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/palmito-1795923355451.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795923288431_t6i4",
     "categoria": "pizza",
     "nome": "Palmito",
