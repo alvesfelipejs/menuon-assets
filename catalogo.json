@@ -148,10 +148,12 @@
       "Catuperu"
     ],
     "tags": [
+      "mussarela",
       "peito de peru",
       "catupiry"
     ],
     "ingredientes": [
+      "mussarela",
       "peito de peru",
       "catupiry"
     ],
@@ -161,7 +163,9 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-29T03:34:56.692Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/catuperu-1795923294130.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "dataAtualizacao": "2026-11-29T03:43:52.661Z",
+    "atualizadoPor": "felipe"
   },
   {
     "id": "item_1795923344022_791n",
