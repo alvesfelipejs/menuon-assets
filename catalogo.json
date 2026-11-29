@@ -1,5 +1,35 @@
 [
   {
+    "id": "item_1795918007785_n85w",
+    "categoria": "pizza",
+    "nome": "Caipira",
+    "nomePrincipal": "Caipira",
+    "nomes": [
+      "Caipira"
+    ],
+    "tags": [
+      "mussarela",
+      "bacon",
+      "milho",
+      "frango",
+      "oregano"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "bacon",
+      "milho",
+      "frango",
+      "oregano"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/caipira-1795918005659.webp",
+    "path": "sabores/caipira-1795918005659.webp",
+    "arquivo": "sabores/caipira-1795918005659.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-29T02:06:47.785Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/caipira-1795918005659.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795917777916_0qdl",
     "categoria": "pizza",
     "nome": "Portuguesa",
