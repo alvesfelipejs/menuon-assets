@@ -132,6 +132,34 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1795923304861_ip25",
+    "categoria": "pizza",
+    "nome": "Lombo com Catupiry",
+    "nomePrincipal": "Lombo com Catupiry",
+    "nomes": [
+      "Lombo com Catupiry"
+    ],
+    "tags": [
+      "mussarela",
+      "lombo",
+      "tomate",
+      "catupiry"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "lombo",
+      "tomate",
+      "catupiry"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/lombo-com-catupiry-1795923302711.webp",
+    "path": "sabores/lombo-com-catupiry-1795923302711.webp",
+    "arquivo": "sabores/lombo-com-catupiry-1795923302711.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-29T03:35:04.861Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/lombo-com-catupiry-1795923302711.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795923288431_t6i4",
     "categoria": "pizza",
     "nome": "Palmito",
