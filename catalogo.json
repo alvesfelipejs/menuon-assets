@@ -330,6 +330,36 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1795923331884_w94f",
+    "categoria": "pizza",
+    "nome": "Portuguesa",
+    "nomePrincipal": "Portuguesa",
+    "nomes": [
+      "Portuguesa"
+    ],
+    "tags": [
+      "mussarela",
+      "presunto",
+      "ovo picado",
+      "cebola",
+      "bacon"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "presunto",
+      "ovo picado",
+      "cebola",
+      "bacon"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/portuguesa-1795923329428.webp",
+    "path": "sabores/portuguesa-1795923329428.webp",
+    "arquivo": "sabores/portuguesa-1795923329428.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-29T03:35:31.884Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/portuguesa-1795923329428.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795917777916_0qdl",
     "categoria": "pizza",
     "nome": "Portuguesa",
