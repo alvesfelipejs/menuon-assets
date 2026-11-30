@@ -800,5 +800,35 @@
     "dataCriacao": "2026-11-30T19:09:03.301Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/toscana-1796065741381.webp",
     "extensao": "webp"
+  },
+  {
+    "id": "item_1796065770465_kfg9",
+    "categoria": "pizza",
+    "nome": "Vegetariana",
+    "nomePrincipal": "Vegetariana",
+    "nomes": [
+      "Vegetariana"
+    ],
+    "tags": [
+      "mussarela",
+      "tomate",
+      "palmito",
+      "brócolis",
+      "champignon"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "tomate",
+      "palmito",
+      "brócolis",
+      "champignon"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/vegetariana-1796065768720.webp",
+    "path": "sabores/vegetariana-1796065768720.webp",
+    "arquivo": "sabores/vegetariana-1796065768720.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-30T19:09:30.465Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/vegetariana-1796065768720.webp",
+    "extensao": "webp"
   }
 ]
