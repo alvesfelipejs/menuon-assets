@@ -172,6 +172,34 @@
     "atualizadoPor": "felipe"
   },
   {
+    "id": "item_1796065722656_8bcn",
+    "categoria": "pizza",
+    "nome": "Da Casa",
+    "nomePrincipal": "Da Casa",
+    "nomes": [
+      "Da Casa"
+    ],
+    "tags": [
+      "mussarela",
+      "calabresa",
+      "ovo",
+      "cebola"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "calabresa",
+      "ovo",
+      "cebola"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/da-casa-1796065721300.webp",
+    "path": "sabores/da-casa-1796065721300.webp",
+    "arquivo": "sabores/da-casa-1796065721300.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-30T19:08:42.656Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/da-casa-1796065721300.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795923344022_791n",
     "categoria": "pizza",
     "nome": "Frango",
