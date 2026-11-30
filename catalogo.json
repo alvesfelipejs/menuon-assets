@@ -528,6 +528,30 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1796065780727_8vc0",
+    "categoria": "pizza",
+    "nome": "Mussarela",
+    "nomePrincipal": "Mussarela",
+    "nomes": [
+      "Mussarela"
+    ],
+    "tags": [
+      "mussarela",
+      "tomate"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "tomate"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/mussarela-1796065779028.webp",
+    "path": "sabores/mussarela-1796065779028.webp",
+    "arquivo": "sabores/mussarela-1796065779028.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-30T19:09:40.727Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/mussarela-1796065779028.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1796065760371_my1n",
     "categoria": "pizza",
     "nome": "Napoli",
