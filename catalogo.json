@@ -630,6 +630,34 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1796065765336_2pd2",
+    "categoria": "pizza",
+    "nome": "Pasqulina",
+    "nomePrincipal": "Pasqulina",
+    "nomes": [
+      "Pasqulina"
+    ],
+    "tags": [
+      "mussarela",
+      "bacon",
+      "catupiry",
+      "parmesão"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "bacon",
+      "catupiry",
+      "parmesão"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/pasqulina-1796065763661.webp",
+    "path": "sabores/pasqulina-1796065763661.webp",
+    "arquivo": "sabores/pasqulina-1796065763661.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-30T19:09:25.336Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/pasqulina-1796065763661.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1796065728195_rvxe",
     "categoria": "pizza",
     "nome": "Paulista",
