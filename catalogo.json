@@ -392,6 +392,32 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1796065754959_emjg",
+    "categoria": "pizza",
+    "nome": "Madre",
+    "nomePrincipal": "Madre",
+    "nomes": [
+      "Madre"
+    ],
+    "tags": [
+      "mussarela",
+      "bacon",
+      "palmito"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "bacon",
+      "palmito"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/madre-1796065752444.webp",
+    "path": "sabores/madre-1796065752444.webp",
+    "arquivo": "sabores/madre-1796065752444.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-30T19:09:14.959Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/madre-1796065752444.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1796065749146_9btw",
     "categoria": "pizza",
     "nome": "Madre",
