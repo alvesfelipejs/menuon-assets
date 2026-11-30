@@ -502,6 +502,32 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1796065760371_my1n",
+    "categoria": "pizza",
+    "nome": "Napoli",
+    "nomePrincipal": "Napoli",
+    "nomes": [
+      "Napoli"
+    ],
+    "tags": [
+      "mussarela",
+      "presunto",
+      "catupiry"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "presunto",
+      "catupiry"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/napoli-1796065758496.webp",
+    "path": "sabores/napoli-1796065758496.webp",
+    "arquivo": "sabores/napoli-1796065758496.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-30T19:09:20.371Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/napoli-1796065758496.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795923328040_uyjj",
     "categoria": "pizza",
     "nome": "Napolitana",
