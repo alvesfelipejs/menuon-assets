@@ -60,6 +60,30 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1796065799024_my95",
+    "categoria": "pizza",
+    "nome": "Alho",
+    "nomePrincipal": "Alho",
+    "nomes": [
+      "Alho"
+    ],
+    "tags": [
+      "alho",
+      "parmesão"
+    ],
+    "ingredientes": [
+      "alho",
+      "parmesão"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/alho-1796065796945.webp",
+    "path": "sabores/alho-1796065796945.webp",
+    "arquivo": "sabores/alho-1796065796945.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-30T19:09:59.024Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/alho-1796065796945.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795923292317_p2cj",
     "categoria": "pizza",
     "nome": "Alho",
