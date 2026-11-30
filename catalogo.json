@@ -192,6 +192,30 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1796065804452_2vjj",
+    "categoria": "pizza",
+    "nome": "Catuperu",
+    "nomePrincipal": "Catuperu",
+    "nomes": [
+      "Catuperu"
+    ],
+    "tags": [
+      "peito de peru",
+      "catupiry"
+    ],
+    "ingredientes": [
+      "peito de peru",
+      "catupiry"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/catuperu-1796065802756.webp",
+    "path": "sabores/catuperu-1796065802756.webp",
+    "arquivo": "sabores/catuperu-1796065802756.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-30T19:10:04.452Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/catuperu-1796065802756.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795923296692_evmi",
     "categoria": "pizza",
     "nome": "Catuperu",
