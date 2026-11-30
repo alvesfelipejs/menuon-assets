@@ -88,6 +88,30 @@
     "atualizadoPor": "felipe"
   },
   {
+    "id": "item_1796065793293_v2ib",
+    "categoria": "pizza",
+    "nome": "Brócolis",
+    "nomePrincipal": "Brócolis",
+    "nomes": [
+      "Brócolis"
+    ],
+    "tags": [
+      "brócolis",
+      "catupiry"
+    ],
+    "ingredientes": [
+      "brócolis",
+      "catupiry"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/brocolis-1796065791577.webp",
+    "path": "sabores/brocolis-1796065791577.webp",
+    "arquivo": "sabores/brocolis-1796065791577.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-30T19:09:53.293Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/brocolis-1796065791577.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795918007785_n85w",
     "categoria": "pizza",
     "nome": "Caipira",
