@@ -394,6 +394,36 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1796065733058_xq85",
+    "categoria": "pizza",
+    "nome": "Mista",
+    "nomePrincipal": "Mista",
+    "nomes": [
+      "Mista"
+    ],
+    "tags": [
+      "mussarela",
+      "frango",
+      "presunto",
+      "palmito",
+      "ervilha"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "frango",
+      "presunto",
+      "palmito",
+      "ervilha"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/mista-1796065731288.webp",
+    "path": "sabores/mista-1796065731288.webp",
+    "arquivo": "sabores/mista-1796065731288.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-30T19:08:53.058Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/mista-1796065731288.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795923328040_uyjj",
     "categoria": "pizza",
     "nome": "Napolitana",
