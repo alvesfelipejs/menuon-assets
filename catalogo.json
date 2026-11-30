@@ -528,6 +528,28 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1796065786376_g1y2",
+    "categoria": "pizza",
+    "nome": "Mussarela",
+    "nomePrincipal": "Mussarela",
+    "nomes": [
+      "Mussarela"
+    ],
+    "tags": [
+      "mussarela"
+    ],
+    "ingredientes": [
+      "mussarela"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/mussarela-1796065784703.webp",
+    "path": "sabores/mussarela-1796065784703.webp",
+    "arquivo": "sabores/mussarela-1796065784703.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-30T19:09:46.376Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/mussarela-1796065784703.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1796065780727_8vc0",
     "categoria": "pizza",
     "nome": "Mussarela",
