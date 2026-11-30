@@ -496,6 +496,34 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1796065728195_rvxe",
+    "categoria": "pizza",
+    "nome": "Paulista",
+    "nomePrincipal": "Paulista",
+    "nomes": [
+      "Paulista"
+    ],
+    "tags": [
+      "mussarela",
+      "presunto",
+      "palmito",
+      "ervilha"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "presunto",
+      "palmito",
+      "ervilha"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/paulista-1796065726818.webp",
+    "path": "sabores/paulista-1796065726818.webp",
+    "arquivo": "sabores/paulista-1796065726818.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-30T19:08:48.195Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/paulista-1796065726818.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795923331884_w94f",
     "categoria": "pizza",
     "nome": "Portuguesa",
