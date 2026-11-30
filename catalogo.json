@@ -172,6 +172,32 @@
     "atualizadoPor": "felipe"
   },
   {
+    "id": "item_1796065737863_0knb",
+    "categoria": "pizza",
+    "nome": "Champignon",
+    "nomePrincipal": "Champignon",
+    "nomes": [
+      "Champignon"
+    ],
+    "tags": [
+      "mussarela",
+      "champignon",
+      "parmesão"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "champignon",
+      "parmesão"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/champignon-1796065736270.webp",
+    "path": "sabores/champignon-1796065736270.webp",
+    "arquivo": "sabores/champignon-1796065736270.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-30T19:08:57.863Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/champignon-1796065736270.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1796065722656_8bcn",
     "categoria": "pizza",
     "nome": "Da Casa",
