@@ -666,5 +666,33 @@
     "dataCriacao": "2026-11-29T03:35:24.217Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/presunto-1795923321987.webp",
     "extensao": "webp"
+  },
+  {
+    "id": "item_1796065743301_umle",
+    "categoria": "pizza",
+    "nome": "Toscana",
+    "nomePrincipal": "Toscana",
+    "nomes": [
+      "Toscana"
+    ],
+    "tags": [
+      "mussarela",
+      "bacon",
+      "palmito",
+      "champignon"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "bacon",
+      "palmito",
+      "champignon"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/toscana-1796065741381.webp",
+    "path": "sabores/toscana-1796065741381.webp",
+    "arquivo": "sabores/toscana-1796065741381.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-11-30T19:09:03.301Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/toscana-1796065741381.webp",
+    "extensao": "webp"
   }
 ]
