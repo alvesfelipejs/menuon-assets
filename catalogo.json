@@ -11,14 +11,14 @@
       "mussarela",
       "provolone",
       "parmesão",
-      "catupiry",
+      "requeijão",
       "cheddar"
     ],
     "ingredientes": [
       "mussarela",
       "provolone",
       "parmesão",
-      "catupiry",
+      "requeijão",
       "cheddar"
     ],
     "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/4-queijos-1795923314357.webp",
@@ -28,7 +28,11 @@
     "dataCriacao": "2026-11-29T03:35:16.352Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/4-queijos-1795923314357.webp",
     "extensao": "webp",
-    "tags_ocultas": []
+    "tags_ocultas": [
+      "catupiry"
+    ],
+    "dataAtualizacao": "2026-12-03T04:35:01.005Z",
+    "atualizadoPor": "felipe"
   },
   {
     "id": "item_1795923312533_ffbk",
@@ -42,14 +46,14 @@
       "mussarela",
       "parmesão",
       "provolone",
-      "catupiry",
+      "requeijão",
       "gorgonzola"
     ],
     "ingredientes": [
       "mussarela",
       "parmesão",
       "provolone",
-      "catupiry",
+      "requeijão",
       "gorgonzola"
     ],
     "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/4-queijos-1795923310430.webp",
@@ -59,7 +63,11 @@
     "dataCriacao": "2026-11-29T03:35:12.533Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/4-queijos-1795923310430.webp",
     "extensao": "webp",
-    "tags_ocultas": []
+    "tags_ocultas": [
+      "catupiry"
+    ],
+    "dataAtualizacao": "2026-12-03T04:35:01.005Z",
+    "atualizadoPor": "felipe"
   },
   {
     "id": "item_1796065799024_my95",
@@ -125,11 +133,11 @@
     ],
     "tags": [
       "brócolis",
-      "catupiry"
+      "requeijão"
     ],
     "ingredientes": [
       "brócolis",
-      "catupiry"
+      "requeijão"
     ],
     "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/brocolis-1796065791577.webp",
     "path": "sabores/brocolis-1796065791577.webp",
@@ -138,7 +146,11 @@
     "dataCriacao": "2026-11-30T19:09:53.293Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/brocolis-1796065791577.webp",
     "extensao": "webp",
-    "tags_ocultas": []
+    "tags_ocultas": [
+      "catupiry"
+    ],
+    "dataAtualizacao": "2026-12-03T04:35:01.005Z",
+    "atualizadoPor": "felipe"
   },
   {
     "id": "item_1795918007785_n85w",
@@ -208,11 +220,11 @@
     ],
     "tags": [
       "peito de peru",
-      "catupiry"
+      "requeijão"
     ],
     "ingredientes": [
       "peito de peru",
-      "catupiry"
+      "requeijão"
     ],
     "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/catuperu-1796065802756.webp",
     "path": "sabores/catuperu-1796065802756.webp",
@@ -221,7 +233,11 @@
     "dataCriacao": "2026-11-30T19:10:04.452Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/catuperu-1796065802756.webp",
     "extensao": "webp",
-    "tags_ocultas": []
+    "tags_ocultas": [
+      "catupiry"
+    ],
+    "dataAtualizacao": "2026-12-03T04:35:01.005Z",
+    "atualizadoPor": "felipe"
   },
   {
     "id": "item_1795923296692_evmi",
@@ -234,12 +250,12 @@
     "tags": [
       "mussarela",
       "peito de peru",
-      "catupiry"
+      "requeijão"
     ],
     "ingredientes": [
       "mussarela",
       "peito de peru",
-      "catupiry"
+      "requeijão"
     ],
     "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/catuperu-1795923294130.webp",
     "path": "sabores/catuperu-1795923294130.webp",
@@ -248,9 +264,11 @@
     "dataCriacao": "2026-11-29T03:34:56.692Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/catuperu-1795923294130.webp",
     "extensao": "webp",
-    "dataAtualizacao": "2026-11-29T03:43:52.661Z",
+    "dataAtualizacao": "2026-12-03T04:35:01.005Z",
     "atualizadoPor": "felipe",
-    "tags_ocultas": []
+    "tags_ocultas": [
+      "catupiry"
+    ]
   },
   {
     "id": "item_1796065737863_0knb",
@@ -458,22 +476,22 @@
   {
     "id": "item_1795923304861_ip25",
     "categoria": "pizza",
-    "nome": "Lombo com Catupiry",
-    "nomePrincipal": "Lombo com Catupiry",
+    "nome": "Lombo com Requeijão",
+    "nomePrincipal": "Lombo com Requeijão",
     "nomes": [
-      "Lombo com Catupiry"
+      "Lombo com Requeijão"
     ],
     "tags": [
       "mussarela",
       "lombo",
       "tomate",
-      "catupiry"
+      "requeijão"
     ],
     "ingredientes": [
       "mussarela",
       "lombo",
       "tomate",
-      "catupiry"
+      "requeijão"
     ],
     "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/lombo-com-catupiry-1795923302711.webp",
     "path": "sabores/lombo-com-catupiry-1795923302711.webp",
@@ -482,7 +500,11 @@
     "dataCriacao": "2026-11-29T03:35:04.861Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/lombo-com-catupiry-1795923302711.webp",
     "extensao": "webp",
-    "tags_ocultas": []
+    "tags_ocultas": [
+      "catupiry"
+    ],
+    "dataAtualizacao": "2026-12-03T04:35:01.005Z",
+    "atualizadoPor": "felipe"
   },
   {
     "id": "item_1796065754959_emjg",
@@ -825,13 +847,13 @@
     "tags": [
       "mussarela",
       "bacon",
-      "catupiry",
+      "requeijão",
       "parmesão"
     ],
     "ingredientes": [
       "mussarela",
       "bacon",
-      "catupiry",
+      "requeijão",
       "parmesão"
     ],
     "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/pasqulina-1796065763661.webp",
@@ -841,7 +863,11 @@
     "dataCriacao": "2026-11-30T19:09:25.336Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/pasqulina-1796065763661.webp",
     "extensao": "webp",
-    "tags_ocultas": []
+    "tags_ocultas": [
+      "catupiry"
+    ],
+    "dataAtualizacao": "2026-12-03T04:35:01.005Z",
+    "atualizadoPor": "felipe"
   },
   {
     "id": "item_1796065728195_rvxe",
