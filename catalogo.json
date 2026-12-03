@@ -1409,6 +1409,33 @@
     "tags_ocultas": []
   },
   {
+    "id": "item_1796274590589_pdjd",
+    "categoria": "pizza",
+    "nome": "Strogonoff de Frango",
+    "nomePrincipal": "Strogonoff de Frango",
+    "nomes": [
+      "Strogonoff de Frango"
+    ],
+    "tags": [
+      "mussarela",
+      "strogonoff de frango",
+      "batata palha"
+    ],
+    "tags_ocultas": [],
+    "ingredientes": [
+      "mussarela",
+      "strogonoff de frango",
+      "batata palha"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/strogonoff-de-frango-1796274588093.webp",
+    "path": "sabores/strogonoff-de-frango-1796274588093.webp",
+    "arquivo": "sabores/strogonoff-de-frango-1796274588093.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-12-03T05:09:50.589Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/strogonoff-de-frango-1796274588093.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1796065743301_umle",
     "categoria": "pizza",
     "nome": "Toscana",
