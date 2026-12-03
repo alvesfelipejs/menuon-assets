@@ -51,8 +51,10 @@
   },
   {
     "id": "rule_prestigio",
-    "termo_bloqueado": "Prestígio",
-    "termo_substituto": "Coco com Chocolate"
+    "termo_bloqueado": "Prestigio",
+    "termo_substituto": "Coco",
+    "criado_por": "felipe",
+    "criado_em": "2026-12-03T04:38:09.459Z"
   },
   {
     "id": "rule_sensacao",
