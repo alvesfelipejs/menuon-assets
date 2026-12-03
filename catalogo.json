@@ -124,6 +124,35 @@
     "tags_ocultas": []
   },
   {
+    "id": "item_1796274550779_gz9p",
+    "categoria": "pizza",
+    "nome": "Amendoim",
+    "nomePrincipal": "Amendoim",
+    "nomes": [
+      "Amendoim"
+    ],
+    "tags": [
+      "chocolate",
+      "amendoim",
+      "creme de leite"
+    ],
+    "tags_ocultas": [
+      "shot"
+    ],
+    "ingredientes": [
+      "chocolate",
+      "amendoim",
+      "creme de leite"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/amendoim-1796274548371.webp",
+    "path": "sabores/amendoim-1796274548371.webp",
+    "arquivo": "sabores/amendoim-1796274548371.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-12-03T05:09:10.779Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/amendoim-1796274548371.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1796274526119_ki8j",
     "categoria": "pizza",
     "nome": "Banana",
