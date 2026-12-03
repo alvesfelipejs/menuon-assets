@@ -124,6 +124,33 @@
     "tags_ocultas": []
   },
   {
+    "id": "item_1796274526119_ki8j",
+    "categoria": "pizza",
+    "nome": "Banana",
+    "nomePrincipal": "Banana",
+    "nomes": [
+      "Banana"
+    ],
+    "tags": [
+      "banana",
+      "canela",
+      "doce de leite"
+    ],
+    "tags_ocultas": [],
+    "ingredientes": [
+      "banana",
+      "canela",
+      "doce de leite"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/banana-1796274523516.webp",
+    "path": "sabores/banana-1796274523516.webp",
+    "arquivo": "sabores/banana-1796274523516.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-12-03T05:08:46.119Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/banana-1796274523516.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1796065793293_v2ib",
     "categoria": "pizza",
     "nome": "Brócolis",
