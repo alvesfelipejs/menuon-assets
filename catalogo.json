@@ -151,6 +151,35 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1796274530823_j0bd",
+    "categoria": "pizza",
+    "nome": "Banana Nevada",
+    "nomePrincipal": "Banana Nevada",
+    "nomes": [
+      "Banana Nevada"
+    ],
+    "tags": [
+      "banana",
+      "chocolate branco",
+      "amendoim",
+      "leite condensado"
+    ],
+    "tags_ocultas": [],
+    "ingredientes": [
+      "banana",
+      "chocolate branco",
+      "amendoim",
+      "leite condensado"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/banana-nevada-1796274528265.webp",
+    "path": "sabores/banana-nevada-1796274528265.webp",
+    "arquivo": "sabores/banana-nevada-1796274528265.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-12-03T05:08:50.823Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/banana-nevada-1796274528265.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1796065793293_v2ib",
     "categoria": "pizza",
     "nome": "Brócolis",
