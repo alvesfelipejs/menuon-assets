@@ -497,6 +497,31 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1796274570903_pltu",
+    "categoria": "pizza",
+    "nome": "Chocolate Preto",
+    "nomePrincipal": "Chocolate Preto",
+    "nomes": [
+      "Chocolate Preto"
+    ],
+    "tags": [
+      "chocolate preto",
+      "creme de leite"
+    ],
+    "tags_ocultas": [],
+    "ingredientes": [
+      "chocolate preto",
+      "creme de leite"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/chocolate-preto-1796274568528.webp",
+    "path": "sabores/chocolate-preto-1796274568528.webp",
+    "arquivo": "sabores/chocolate-preto-1796274568528.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-12-03T05:09:30.903Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/chocolate-preto-1796274568528.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1796274546286_7uq4",
     "categoria": "pizza",
     "nome": "Coco",
