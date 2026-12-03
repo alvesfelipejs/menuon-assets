@@ -878,6 +878,33 @@
     "tags_ocultas": []
   },
   {
+    "id": "item_1796274556264_9560",
+    "categoria": "pizza",
+    "nome": "Morango",
+    "nomePrincipal": "Morango",
+    "nomes": [
+      "Morango"
+    ],
+    "tags": [
+      "chocolate branco",
+      "morango",
+      "leite condensado"
+    ],
+    "tags_ocultas": [],
+    "ingredientes": [
+      "chocolate branco",
+      "morango",
+      "leite condensado"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/morango-1796274553693.webp",
+    "path": "sabores/morango-1796274553693.webp",
+    "arquivo": "sabores/morango-1796274553693.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-12-03T05:09:16.264Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/morango-1796274553693.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1796065786376_g1y2",
     "categoria": "pizza",
     "nome": "Mussarela",
