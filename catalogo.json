@@ -928,6 +928,35 @@
     "tags_ocultas": []
   },
   {
+    "id": "item_1796274600115_3l6q",
+    "categoria": "pizza",
+    "nome": "Mexicana",
+    "nomePrincipal": "Mexicana",
+    "nomes": [
+      "Mexicana"
+    ],
+    "tags": [
+      "mussarela",
+      "carne moída",
+      "pimentão",
+      "tomate"
+    ],
+    "tags_ocultas": [],
+    "ingredientes": [
+      "mussarela",
+      "carne moída",
+      "pimentão",
+      "tomate"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/mexicana-1796274597747.webp",
+    "path": "sabores/mexicana-1796274597747.webp",
+    "arquivo": "sabores/mexicana-1796274597747.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-12-03T05:10:00.115Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/mexicana-1796274597747.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1796065775346_otsw",
     "categoria": "pizza",
     "nome": "Milho",
