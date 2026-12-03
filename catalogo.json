@@ -472,6 +472,33 @@
     "tags_ocultas": []
   },
   {
+    "id": "item_1796274541154_i41j",
+    "categoria": "pizza",
+    "nome": "Dois Amores",
+    "nomePrincipal": "Dois Amores",
+    "nomes": [
+      "Dois Amores"
+    ],
+    "tags": [
+      "chocolate branco",
+      "chocolate preto",
+      "creme de leite"
+    ],
+    "tags_ocultas": [],
+    "ingredientes": [
+      "chocolate branco",
+      "chocolate preto",
+      "creme de leite"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/dois-amores-1796274538253.webp",
+    "path": "sabores/dois-amores-1796274538253.webp",
+    "arquivo": "sabores/dois-amores-1796274538253.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-12-03T05:09:01.154Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/dois-amores-1796274538253.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795923344022_791n",
     "categoria": "pizza",
     "nome": "Frango",
