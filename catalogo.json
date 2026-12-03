@@ -607,6 +607,39 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1796274580983_c32x",
+    "categoria": "pizza",
+    "nome": "Filé 4 Queijos",
+    "nomePrincipal": "Filé 4 Queijos",
+    "nomes": [
+      "Filé 4 Queijos"
+    ],
+    "tags": [
+      "mussarela",
+      "filé",
+      "parmesão",
+      "requeijão",
+      "cheddar"
+    ],
+    "tags_ocultas": [
+      "catupiry"
+    ],
+    "ingredientes": [
+      "mussarela",
+      "filé",
+      "parmesão",
+      "requeijão",
+      "cheddar"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/file-4-queijos-1796274578414.webp",
+    "path": "sabores/file-4-queijos-1796274578414.webp",
+    "arquivo": "sabores/file-4-queijos-1796274578414.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-12-03T05:09:40.983Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/file-4-queijos-1796274578414.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1795923344022_791n",
     "categoria": "pizza",
     "nome": "Frango",
