@@ -336,20 +336,20 @@
   {
     "id": "item_1795923339874_bk9k",
     "categoria": "pizza",
-    "nome": "Frango com Catupiry",
-    "nomePrincipal": "Frango com Catupiry",
+    "nome": "Frango com Requeijão",
+    "nomePrincipal": "Frango com Requeijão",
     "nomes": [
-      "Frango com Catupiry"
+      "Frango com Requeijão"
     ],
     "tags": [
       "mussarela",
       "frango",
-      "catupiry"
+      "requeijão"
     ],
     "ingredientes": [
       "mussarela",
       "frango",
-      "catupiry"
+      "requeijão"
     ],
     "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/frango-com-catupiry-1795923337768.webp",
     "path": "sabores/frango-com-catupiry-1795923337768.webp",
@@ -358,7 +358,11 @@
     "dataCriacao": "2026-11-29T03:35:39.874Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/frango-com-catupiry-1795923337768.webp",
     "extensao": "webp",
-    "tags_ocultas": []
+    "tags_ocultas": [
+      "catupiry"
+    ],
+    "dataAtualizacao": "2026-12-03T04:34:14.140Z",
+    "atualizadoPor": "felipe"
   },
   {
     "id": "item_1795923336006_eoz6",
