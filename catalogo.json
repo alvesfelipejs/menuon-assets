@@ -153,6 +153,33 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1796274605124_f7v3",
+    "categoria": "pizza",
+    "nome": "Atum",
+    "nomePrincipal": "Atum",
+    "nomes": [
+      "Atum"
+    ],
+    "tags": [
+      "mussarela",
+      "atum",
+      "cebola"
+    ],
+    "tags_ocultas": [],
+    "ingredientes": [
+      "mussarela",
+      "atum",
+      "cebola"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/atum-1796274602620.webp",
+    "path": "sabores/atum-1796274602620.webp",
+    "arquivo": "sabores/atum-1796274602620.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-12-03T05:10:05.124Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/atum-1796274602620.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1796274585892_gilv",
     "categoria": "pizza",
     "nome": "Bacon",
