@@ -628,6 +628,35 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1796281461083_g3fw",
+    "categoria": "pizza",
+    "nome": "Confete",
+    "nomePrincipal": "Confete",
+    "nomes": [
+      "Confete"
+    ],
+    "tags": [
+      "chocolate preto",
+      "confete"
+    ],
+    "tags_ocultas": [
+      "mm",
+      "m&m",
+      "mms"
+    ],
+    "ingredientes": [
+      "chocolate preto",
+      "confete"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/confete-1796281458207.webp",
+    "path": "sabores/confete-1796281458207.webp",
+    "arquivo": "sabores/confete-1796281458207.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-12-03T07:04:21.083Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/confete-1796281458207.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1796274614863_caqs",
     "categoria": "pizza",
     "nome": "Coração",
