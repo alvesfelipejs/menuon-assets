@@ -211,6 +211,37 @@
     "tags_ocultas": []
   },
   {
+    "id": "item_1796274516692_e6jq",
+    "categoria": "pizza",
+    "nome": "California Agridoce",
+    "nomePrincipal": "California Agridoce",
+    "nomes": [
+      "California Agridoce"
+    ],
+    "tags": [
+      "mussarela",
+      "lombo canadense",
+      "figo",
+      "abacaxi",
+      "pessego"
+    ],
+    "tags_ocultas": [],
+    "ingredientes": [
+      "mussarela",
+      "lombo canadense",
+      "figo",
+      "abacaxi",
+      "pessego"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/california-agridoce-1796274514014.webp",
+    "path": "sabores/california-agridoce-1796274514014.webp",
+    "arquivo": "sabores/california-agridoce-1796274514014.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-12-03T05:08:36.692Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/california-agridoce-1796274514014.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1796065804452_2vjj",
     "categoria": "pizza",
     "nome": "Catuperu",
