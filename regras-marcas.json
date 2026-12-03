@@ -1,0 +1,74 @@
+[
+  {
+    "id": "rule_bis",
+    "termo_bloqueado": "Bis",
+    "termo_substituto": "Wafer de Chocolate"
+  },
+  {
+    "id": "rule_catupiry",
+    "termo_bloqueado": "Catupiry",
+    "termo_substituto": "Requeijão"
+  },
+  {
+    "id": "rule_doritos",
+    "termo_bloqueado": "Doritos",
+    "termo_substituto": "Tortilha de Milho"
+  },
+  {
+    "id": "rule_kitkat",
+    "termo_bloqueado": "KitKat",
+    "termo_substituto": "Wafer com Chocolate"
+  },
+  {
+    "id": "rule_mm",
+    "termo_bloqueado": "M&M",
+    "termo_substituto": "Confeitos de Chocolate"
+  },
+  {
+    "id": "rule_nutella",
+    "termo_bloqueado": "Nutella",
+    "termo_substituto": "Creme de Avelã"
+  },
+  {
+    "id": "rule_oreo",
+    "termo_bloqueado": "Oreo",
+    "termo_substituto": "Biscoito de Chocolate"
+  },
+  {
+    "id": "rule_ouro_branco",
+    "termo_bloqueado": "Ouro Branco",
+    "termo_substituto": "Bombom"
+  },
+  {
+    "id": "rule_ovomaltine",
+    "termo_bloqueado": "Ovomaltine",
+    "termo_substituto": "Flocos Crocantes de Chocolate"
+  },
+  {
+    "id": "rule_philadelphia",
+    "termo_bloqueado": "Philadelphia",
+    "termo_substituto": "Cream Cheese"
+  },
+  {
+    "id": "rule_prestigio",
+    "termo_bloqueado": "Prestígio",
+    "termo_substituto": "Coco com Chocolate"
+  },
+  {
+    "id": "rule_sensacao",
+    "termo_bloqueado": "Sensação",
+    "termo_substituto": "Morango com Chocolate"
+  },
+  {
+    "id": "rule_shot",
+    "termo_bloqueado": "shot",
+    "termo_substituto": "Amendoim",
+    "criado_por": "felipe",
+    "criado_em": "2026-12-03T04:34:58.158Z"
+  },
+  {
+    "id": "rule_sonho_de_valsa",
+    "termo_bloqueado": "Sonho de Valsa",
+    "termo_substituto": "Bombom"
+  }
+]
