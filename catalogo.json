@@ -472,6 +472,31 @@
     "tags_ocultas": []
   },
   {
+    "id": "item_1796274566396_jak3",
+    "categoria": "pizza",
+    "nome": "Chocolate Branco",
+    "nomePrincipal": "Chocolate Branco",
+    "nomes": [
+      "Chocolate Branco"
+    ],
+    "tags": [
+      "chocolate branco",
+      "creme de leite"
+    ],
+    "tags_ocultas": [],
+    "ingredientes": [
+      "chocolate branco",
+      "creme de leite"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/chocolate-branco-1796274563872.webp",
+    "path": "sabores/chocolate-branco-1796274563872.webp",
+    "arquivo": "sabores/chocolate-branco-1796274563872.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-12-03T05:09:26.396Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/chocolate-branco-1796274563872.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1796274546286_7uq4",
     "categoria": "pizza",
     "nome": "Coco",
