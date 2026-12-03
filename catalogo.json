@@ -27,7 +27,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-29T03:35:16.352Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/4-queijos-1795923314357.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1795923312533_ffbk",
@@ -57,7 +58,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-29T03:35:12.533Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/4-queijos-1795923310430.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1796065799024_my95",
@@ -81,7 +83,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-30T19:09:59.024Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/alho-1796065796945.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1795923292317_p2cj",
@@ -109,7 +112,8 @@
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/alho-1795923290242.webp",
     "extensao": "webp",
     "dataAtualizacao": "2026-11-29T03:44:12.259Z",
-    "atualizadoPor": "felipe"
+    "atualizadoPor": "felipe",
+    "tags_ocultas": []
   },
   {
     "id": "item_1796065793293_v2ib",
@@ -133,7 +137,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-30T19:09:53.293Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/brocolis-1796065791577.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1795918007785_n85w",
@@ -163,7 +168,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-29T02:06:47.785Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/caipira-1795918005659.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1795917774240_ts5d",
@@ -189,7 +195,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-29T02:02:54.240Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/calabresa-1795917772095.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1796065804452_2vjj",
@@ -213,7 +220,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-30T19:10:04.452Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/catuperu-1796065802756.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1795923296692_evmi",
@@ -241,7 +249,8 @@
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/catuperu-1795923294130.webp",
     "extensao": "webp",
     "dataAtualizacao": "2026-11-29T03:43:52.661Z",
-    "atualizadoPor": "felipe"
+    "atualizadoPor": "felipe",
+    "tags_ocultas": []
   },
   {
     "id": "item_1796065737863_0knb",
@@ -267,7 +276,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-30T19:08:57.863Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/champignon-1796065736270.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1796065722656_8bcn",
@@ -295,7 +305,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-30T19:08:42.656Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/da-casa-1796065721300.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1795923344022_791n",
@@ -319,7 +330,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-29T03:35:44.022Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/frango-1795923341643.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1795923339874_bk9k",
@@ -345,7 +357,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-29T03:35:39.874Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/frango-com-catupiry-1795923337768.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1795923336006_eoz6",
@@ -375,7 +388,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-29T03:35:36.006Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/frango-supremo-1795923333814.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1795923308797_2f84",
@@ -405,7 +419,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-29T03:35:08.797Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/lombo-1795923306730.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1795923300837_6m6m",
@@ -433,7 +448,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-29T03:35:00.837Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/lombo-ao-creme-1795923298388.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1795923304861_ip25",
@@ -461,7 +477,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-29T03:35:04.861Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/lombo-com-catupiry-1795923302711.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1796065754959_emjg",
@@ -487,7 +504,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-30T19:09:14.959Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/madre-1796065752444.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1796065749146_9btw",
@@ -513,7 +531,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-30T19:09:09.146Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/madre-1796065746784.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1795923320409_l2qd",
@@ -541,7 +560,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-29T03:35:20.409Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/marguerita-1795923318224.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1796065775346_otsw",
@@ -567,7 +587,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-30T19:09:35.346Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/milho-1796065773780.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1796065733058_xq85",
@@ -597,7 +618,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-30T19:08:53.058Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/mista-1796065731288.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1796065786376_g1y2",
@@ -619,7 +641,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-30T19:09:46.376Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/mussarela-1796065784703.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1796065780727_8vc0",
@@ -643,7 +666,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-30T19:09:40.727Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/mussarela-1796065779028.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1796065760371_my1n",
@@ -669,7 +693,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-30T19:09:20.371Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/napoli-1796065758496.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1795923328040_uyjj",
@@ -697,7 +722,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-29T03:35:28.040Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/napolitana-1795923325836.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1795924491105_dl8h",
@@ -721,7 +747,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-29T03:54:51.105Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/palmito-1795924488856.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1795923358402_wya9",
@@ -745,25 +772,26 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-29T03:35:58.402Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/palmito-1795923355451.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1795923353359_6dfd",
     "categoria": "pizza",
-    "nome": "Palmito com Catupiry",
-    "nomePrincipal": "Palmito com Catupiry",
+    "nome": "Palmito com Requeijão",
+    "nomePrincipal": "Palmito com Requeijão",
     "nomes": [
-      "Palmito com Catupiry"
+      "Palmito com Requeijão"
     ],
     "tags": [
       "mussarela",
       "palmito",
-      "catupiry"
+      "requeijão"
     ],
     "ingredientes": [
       "mussarela",
       "palmito",
-      "catupiry"
+      "requeijão"
     ],
     "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/palmito-com-catupiry-1795923351144.webp",
     "path": "sabores/palmito-com-catupiry-1795923351144.webp",
@@ -771,7 +799,12 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-29T03:35:53.359Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/palmito-com-catupiry-1795923351144.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": [
+      "catupiry"
+    ],
+    "dataAtualizacao": "2026-12-03T04:33:25.584Z",
+    "atualizadoPor": "felipe"
   },
   {
     "id": "item_1796065765336_2pd2",
@@ -799,7 +832,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-30T19:09:25.336Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/pasqulina-1796065763661.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1796065728195_rvxe",
@@ -827,7 +861,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-30T19:08:48.195Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/paulista-1796065726818.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1795923331884_w94f",
@@ -857,7 +892,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-29T03:35:31.884Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/portuguesa-1795923329428.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1795917777916_0qdl",
@@ -889,7 +925,8 @@
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/portuguesa-1795923345360.webp",
     "extensao": "webp",
     "dataAtualizacao": "2026-11-29T03:35:47.465Z",
-    "atualizadoPor": "felipe"
+    "atualizadoPor": "felipe",
+    "tags_ocultas": []
   },
   {
     "id": "item_1795923324217_93pi",
@@ -915,7 +952,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-29T03:35:24.217Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/presunto-1795923321987.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1796065743301_umle",
@@ -943,7 +981,8 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-30T19:09:03.301Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/toscana-1796065741381.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   },
   {
     "id": "item_1796065770465_kfg9",
@@ -973,6 +1012,7 @@
     "autor": "felipe",
     "dataCriacao": "2026-11-30T19:09:30.465Z",
     "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/vegetariana-1796065768720.webp",
-    "extensao": "webp"
+    "extensao": "webp",
+    "tags_ocultas": []
   }
 ]
