@@ -1409,6 +1409,33 @@
     "tags_ocultas": []
   },
   {
+    "id": "item_1796274595555_ea4c",
+    "categoria": "pizza",
+    "nome": "Strogonoff de Carne",
+    "nomePrincipal": "Strogonoff de Carne",
+    "nomes": [
+      "Strogonoff de Carne"
+    ],
+    "tags": [
+      "mussarela",
+      "strogonoff de carne",
+      "batata palha"
+    ],
+    "tags_ocultas": [],
+    "ingredientes": [
+      "mussarela",
+      "strogonoff de carne",
+      "batata palha"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/strogonoff-de-carne-1796274593021.webp",
+    "path": "sabores/strogonoff-de-carne-1796274593021.webp",
+    "arquivo": "sabores/strogonoff-de-carne-1796274593021.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-12-03T05:09:55.555Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/strogonoff-de-carne-1796274593021.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1796274590589_pdjd",
     "categoria": "pizza",
     "nome": "Strogonoff de Frango",
