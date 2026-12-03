@@ -151,6 +151,35 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1796274535800_edck",
+    "categoria": "pizza",
+    "nome": "Banana com Amendoim",
+    "nomePrincipal": "Banana com Amendoim",
+    "nomes": [
+      "Banana com Amendoim"
+    ],
+    "tags": [
+      "banana",
+      "chocolate branco",
+      "amendoim",
+      "leite condensado"
+    ],
+    "tags_ocultas": [],
+    "ingredientes": [
+      "banana",
+      "chocolate branco",
+      "amendoim",
+      "leite condensado"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/banana-com-amendoim-1796274533170.webp",
+    "path": "sabores/banana-com-amendoim-1796274533170.webp",
+    "arquivo": "sabores/banana-com-amendoim-1796274533170.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-12-03T05:08:55.800Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/banana-com-amendoim-1796274533170.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1796274530823_j0bd",
     "categoria": "pizza",
     "nome": "Banana Nevada",
