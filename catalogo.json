@@ -437,6 +437,31 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1796274609926_enx0",
+    "categoria": "pizza",
+    "nome": "Camarão",
+    "nomePrincipal": "Camarão",
+    "nomes": [
+      "Camarão"
+    ],
+    "tags": [
+      "mussarela",
+      "camarão"
+    ],
+    "tags_ocultas": [],
+    "ingredientes": [
+      "mussarela",
+      "camarão"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/camarao-1796274607210.webp",
+    "path": "sabores/camarao-1796274607210.webp",
+    "arquivo": "sabores/camarao-1796274607210.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-12-03T05:10:09.926Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/camarao-1796274607210.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1796065804452_2vjj",
     "categoria": "pizza",
     "nome": "Catuperu",
