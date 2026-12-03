@@ -878,6 +878,35 @@
     "tags_ocultas": []
   },
   {
+    "id": "item_1796274561390_k0um",
+    "categoria": "pizza",
+    "nome": "Morango",
+    "nomePrincipal": "Morango",
+    "nomes": [
+      "Morango"
+    ],
+    "tags": [
+      "chocolate preto",
+      "morango",
+      "leite condensado"
+    ],
+    "tags_ocultas": [
+      "sensacao"
+    ],
+    "ingredientes": [
+      "chocolate preto",
+      "morango",
+      "leite condensado"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/morango-1796274558727.webp",
+    "path": "sabores/morango-1796274558727.webp",
+    "arquivo": "sabores/morango-1796274558727.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-12-03T05:09:21.390Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/morango-1796274558727.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1796274556264_9560",
     "categoria": "pizza",
     "nome": "Morango",
