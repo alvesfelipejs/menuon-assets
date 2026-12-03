@@ -711,6 +711,33 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1796274619634_b5fg",
+    "categoria": "pizza",
+    "nome": "Filé",
+    "nomePrincipal": "Filé",
+    "nomes": [
+      "Filé"
+    ],
+    "tags": [
+      "filé",
+      "requeijão"
+    ],
+    "tags_ocultas": [
+      "catupiry"
+    ],
+    "ingredientes": [
+      "filé",
+      "requeijão"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/file-1796274617006.webp",
+    "path": "sabores/file-1796274617006.webp",
+    "arquivo": "sabores/file-1796274617006.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-12-03T05:10:19.634Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/file-1796274617006.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1796274580983_c32x",
     "categoria": "pizza",
     "nome": "Filé 4 Queijos",
