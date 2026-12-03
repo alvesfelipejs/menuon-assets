@@ -242,6 +242,35 @@
     "extensao": "webp"
   },
   {
+    "id": "item_1796274521434_6i6y",
+    "categoria": "pizza",
+    "nome": "California Doce",
+    "nomePrincipal": "California Doce",
+    "nomes": [
+      "California Doce"
+    ],
+    "tags": [
+      "figo",
+      "pessego",
+      "abacaxi",
+      "creme de leite"
+    ],
+    "tags_ocultas": [],
+    "ingredientes": [
+      "figo",
+      "pessego",
+      "abacaxi",
+      "creme de leite"
+    ],
+    "url": "https://cdn.jsdelivr.net/gh/alvesfelipejs/menuon-assets@main/sabores/california-doce-1796274519023.webp",
+    "path": "sabores/california-doce-1796274519023.webp",
+    "arquivo": "sabores/california-doce-1796274519023.webp",
+    "autor": "felipe",
+    "dataCriacao": "2026-12-03T05:08:41.434Z",
+    "rawUrl": "https://raw.githubusercontent.com/alvesfelipejs/menuon-assets/main/sabores/california-doce-1796274519023.webp",
+    "extensao": "webp"
+  },
+  {
     "id": "item_1796065804452_2vjj",
     "categoria": "pizza",
     "nome": "Catuperu",
